@@ -1,0 +1,17 @@
+node_modules
+dist
+.DS_Store
+.env
+temp_props.json
+
+# Ignore large video assets & rendered outputs (sync these via Google Drive instead of Git)
+out/
+public/
+public/**/*.mp4
+*.mp4
+
+# Ignore temporary G3 QA frame extraction output
+qa_frames/
+
+# Ignore local Claude skills junction (canonical skill lives in .agents/skills/)
+.claude/

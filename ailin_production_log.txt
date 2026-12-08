@@ -1,0 +1,1 @@
+YYYY-MM-DD | Hari | SKU | Angle | Format | Status | Nota QA / Filter
